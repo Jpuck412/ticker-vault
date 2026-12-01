@@ -1,0 +1,19 @@
+# After-hours catalyst vault — 2026-12-01 18:25:21.150 EST
+Source: connected Webull AFTER_MARKET top 20 gainers and 10 losers, 19 ATH snapshots. Latest observed trade 2026-12-01T23:25:21.150Z; quote ages relative to that trade, not wall clock. All snapshots ATH. Use extend_hour_volume, not ranking volume. Top five VGAS BYAH ZNB SRFM TDIC; CNCK excluded for 11 shares; GTLB excluded large cap. GIPR additional high-volume wide-spread exception.
+|Symbol|AH price|AH gain|AH volume|Bid/ask|Midpoint spread|Quote ET|Trade ET|Relative quote age sec|Bid/ask size|
+|---|---|---|---|---|---|---|---|---|---|
+|VGAS|2.3093|131.21%|9872421|2.3/2.31|0.43%|18:25:12.470|18:25:20.996|8.7|612/1000|
+|BYAH|1.75|45.83%|3550785|1.73/1.78|2.85%|18:24:40.160|18:25:16.121|41.0|29/2100|
+|ZNB|0.2596|20.24%|5643587|0.2586/0.28|7.95%|18:25:17.976|18:25:21.150|3.2|100/3500|
+|SRFM|0.6302|19.36%|2265415|0.61/0.66|7.87%|18:25:14.254|18:25:21.048|6.9|14/1150|
+|TDIC|2.13|18.33%|2242335|2.05/2.15|4.76%|18:24:48.845|18:25:17.874|32.3|1000/26|
+|GIPR|0.2284|17.91%|5701564|0.2083/0.236|12.47%|18:25:09.330|18:25:14.867|11.8|100/6000|
+|CNCK|1.2|22.46%|11|0.822/1.4|52.03%|18:24:04.065|18:12:09.662|77.1|100/1000|
+|CAPR|1.9079|-0.89%|663730|1.84/2.03|9.82%|18:20:51.854|18:23:31.490|269.3|900/500|
+|CRMT|0.1501|-18.78%|562962|0.1448/0.157|8.08%|18:23:57.427|18:23:56.927|83.7|2190/378|
+|TRUG|1.52|-14.12%|200524|1.42/1.54|8.11%|18:24:47.299|18:25:20.450|33.9|2/110|
+|SPRB|39.9212|-19.59%|870|37.99/64.54|51.79%|16:29:43.879|17:23:23.532|6937.3|15/1|
+## Catalyst research
+VGAS: secondary live-feed headline indicates special cash dividend, not verified original release or timestamp; terms UNKNOWN. https://www.stocktitan.net/news/CAPR/ (trending feed); issuer IR https://www.verdecleanfuels.com/investor-relations.html did not show fresh release in retrieved view. BYAH historical 1-for-50 reverse split effective Feb 20, 2026, SEC https://www.sec.gov/Archives/edgar/data/1986247/000121390026081340/R21.htm ; no fresh catalyst verified. CAPR issuer schedule published Nov 30 12:42 EST, Dec 1 16:30 regulatory update https://www.capricor.com/investors/news-events ; actual call contents and occurrence unverified. CAPR AH -0.89%, no strong positive response at snapshot; not proof of no intervening move. All other fresh catalysts UNKNOWN. Fresh SEC acceptance, 8-K/424B/S-3/ATM/equity line, merger, earnings, clinical and reverse split coverage incomplete; current dilution UNKNOWN. First meaningful response and latency UNKNOWN for all. 
+## Comparison
+Retrieved https://github.com/Jpuck412/ticker-vault/blob/main/research/daily-watch/2026-12-01_0656_EST_runner_outcome_comparison_webull.md . PRE to AH: TDIC 1.8598 -> 2.13 (+14.53%), JEM 4.12 -> 15.85 (+284.71%), SRTM .427 -> .225 (-47.31%), AMBR .79 -> 1.29 (+63.29%), LICN 2.0397 -> 1.8396 (-9.81%), LOOP .1666 -> .1797 (+7.86%), MEDS 1.369 -> 1.26 (-7.96%), CIRC .3296 -> .3459 (+4.95%), TPST .303 -> .4561 (+50.53%), CAPR 2.01 -> 1.9079 (-5.08%). JEM AH +12.97%, 1417407 shares, bid/ask 15.60/16.12; outside usual price band, regular close 14.03 vs prior 1.85, continuation not fresh ignition. TDIC regular close 1.80 vs prior 1.35, continuation. VGAS regular close .9988 vs prior .9997, strong AH-specific change but first ignition UNKNOWN. TPST AH -3.78%, 3368561 shares; historical financing SEC Nov 30 16:57:37 ET https://www.sec.gov/Archives/edgar/data/1544227/000121390026124969/0001213900-26-124969-index.htm . No definitive false ignition. Speed, volume acceleration, tape buyer control, support, defined risk UNKNOWN for all. No trade approved. No continuous 4 PM baseline. Create-only record.
