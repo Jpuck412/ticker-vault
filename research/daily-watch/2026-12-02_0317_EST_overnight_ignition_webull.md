@@ -1,0 +1,15 @@
+# Overnight ignition — 2026-12-02 03:17:19.597 EST
+Source: connected Webull, 24-symbol initial sample, 11-symbol refresh. OVN status; PRE_MARKET ranking stale (prior session) excluded. Not market-wide ranking. Primary five include JEM as exceptional high-price candidate. Quote age relative to latest quote 03:17:19.597, not wall clock. All prices USD; gain vs Dec 1 regular close.
+|Symbol|OVN price|Gain %|OVN volume|Bid/ask|Spread midpoint %|Quote ET|Age sec|Final AH price|Dec 1 18:25 price|
+|---|---|---|---|---|---|---|---|---|---|
+|VGAS|2.85|185.34|1497803|2.84/2.86|0.70|03:17:19.597|0|2.7407|2.3093|
+|BYAH|1.66|38.33|159251|1.66/1.67|0.60|03:17:13.142|6.5|1.76|1.75|
+|TDIC|2.42|34.44|359139|2.42/2.43|0.41|03:17:19.056|0.5|2.49|2.13|
+|ZNB|.2686|24.41|973789|.2655/.2686|1.16|03:17:03.915|15.7|.2759|.2596|
+|JEM|17.30|23.31|400837|17.30/17.33|0.17|03:17:17.086|2.5|14.35|15.85|
+|TWG|1.74|10.13|35886|1.72/1.75|1.73|03:17:01.517|18.1|1.82|UNKNOWN|
+|SRTM|.219|6.62|524813|.219/.2211|0.95|03:17:15.126|4.5|.2104|.225|
+|SRFM|.5295|.28|94293|.5307/.535|0.81|03:17:13.903|5.7|.5528|.6302|
+|LOOP|.1611|-15.21|341067|.1611/.164|1.78|03:17:05.681|13.9|.1585|.1797|
+|TPST|.4451|-6.10|231676|.4402/.4458|1.26|03:17:12.992|6.6|.4436|.4561|
+VGAS issuer release Dec 1, 16:15 ET per Business Wire syndication https://wyow.marketminute.com/article/bizwire-2026-12-1-verde-clean-fuels-inc-announces-special-cash-dividend ; original SEC exhibit https://www.sec.gov/Archives/edgar/data/1841425/000162828026076490/verde1201268kexhibit991.htm ; 8-K https://www.sec.gov/Archives/edgar/data/1841425/000162828026076490/vgasw-20261130.htm . $0.54 special dividend, expected record Dec 14, payment Dec 18, ex Dec 21. SEC acceptance clock UNKNOWN. First observed meaningful response in retrieved archive 18:25:20.996 ET at 2.3093, +131.21%, AH cumulative 9872421; actual first response UNKNOWN. Dividend is not recurring; current dilution clearance UNKNOWN. BYAH historical reverse split Feb 20 https://www.sec.gov/Archives/edgar/data/1986247/000121390026081340/R21.htm ; TPST historical financing Nov 30 16:57:37 https://www.sec.gov/Archives/edgar/data/1544227/000121390026124969/0001213900-26-124969-index.htm . Other fresh catalysts and dilution UNKNOWN. Speed, acceleration, buyer control, support, defined risk, first ignition UNKNOWN for all; no trade approved. SRFM trade older than quote (~22 min); ARBB excluded 437 shares and stale trade, wide spread. Prior archive retrieved research/daily-watch/2026-12-01_1825_EST_afterhours_catalyst_vault_webull.md; Puck Elite V2 README retrieved, evidence-first rules applied. One row per symbol per snapshot; full cross-file dedup not verified. Create-only, no overwrite. No continuous tape or full market overnight leaderboard. VGAS and JEM above final AH; BYAH TDIC ZNB below final AH despite positive gains. TDIC continues above 18:25 observation but below final AH. Session volumes not comparable as acceleration.
