@@ -1,0 +1,18 @@
+# Overnight ignition vault — 2026-12-03 03:16:26.777 EST
+Source: connected Webull AFTER_MARKET top 20 (prior session discovery only) and 27 unique individual US_STOCK snapshots, OVN fields only. Latest quote reference 1796285786777 (08:16:26.777 UTC); quote ages relative to latest quote, not wall clock. No market-wide OVN ranking available in used endpoint. Top five selected by OVN gain among sampled names with meaningful volume; crossed quotes retained as research only. PRE not yet open. Gains vs Dec 2 regular close. Raw timestamps Unix ms UTC.
+|Symbol|OVN price|Gain %|OVN shares|Bid/ask|Spread % midpoint|Quote ms|Trade ms|Quote age s|Change % vs Dec 2 18:26|Change % vs final AH|
+|---|---:|---:|---:|---|---|---|---|---:|---:|---:|
+|LOOP|0.3461|85.08|6492136|0.3451/0.3464|0.38|1796285782124|1796285782124|4.7|4.88|7.85|
+|FGL|0.8485|61.47|1300695|0.8485/0.8288|UNKNOWN crossed|1796285782408|1796285782285|4.4|13.91|10.70|
+|ISPC|4.11|48.91|261039|4.12/4.21|2.16|1796285779363|1796285772963|7.4|-4.26|-3.29|
+|INV|0.0696|36.74|23121439|0.0698/0.0696|UNKNOWN crossed|1796285780296|1796285780296|6.5|UNKNOWN|-23.52|
+|LBGJ|2.43|35.00|436842|2.43/2.44|0.41|1796285780139|1796285780139|6.6|6.58|-8.30|
+|LICN|1.69|25.19|79774|1.67/1.69|1.19|1796285786777|1796285778399|0.0|UNKNOWN|8.71|
+|INLF|2.07|23.95|94565|2.06/2.07|0.48|1796285767678|1796285701536|19.1|0.31|-0.92|
+|SLGB|0.1816|20.34|1601767|0.1792/0.1818|1.44|1796285775052|1796285769439|11.7|-21.32|-9.34|
+|DETX|0.7707|18.55|16|0.771/0.8372|8.23|1796283867860|1796282092673|1918.9|-11.92|-11.92|
+|VWAV|0.0115|-21.23|5564353|0.0114/0.0115|0.87|1796285782932|1796285782932|3.8|2.68|-0.86|
+
+Core five LOOP FGL ISPC INV LBGJ. Exceptions LICN INLF SLGB DETX VWAV. FGL and INV crossed quotes, spread UNKNOWN; ISPC last trade below current bid, asynchronous. DETX 16 shares, stale; VWAV high-volume negative control. INV new to retrieved prior archive, not proof of new ignition; 23.1M shares but down from final AH. LOOP final AH volume 71,784,313, OVN 6,492,136; separate sessions, not acceleration. Other controls VGAS 2.69 -12.95% 196148 OVN; TDIC 2.21 -5.15% 30805; JEM 26.09 -18.32% 232531; ZNB .2838 -6.64% 124103; BYAH 2.34 -.85% 39647; TWG 4 +2.56% 74061. 
+Comparison: retrieved [Dec 2 AH](2026-12-02_1826_EST_afterhours_catalyst_vault_webull.md) blob 01ee5ca7fd37cfae472a77ae20a9ea033c3f854f; retrieved https://github.com/Jpuck412/puck-elite-price-action-v2/blob/main/README.md evidence rules. Directory listing returned no Dec 3 match in inspected response; full cross-file dedup unverified. Unique date/symbol/snapshot within record; create-only.
+Catalysts: fresh search did not establish Dec 2/3 original catalyst for core five. LOOP historical Nov 30 07:00 ET secondary filing listing reports 38,739,117 shares sold Nov 25 for $6,637,549 gross; Nov 25 amendment lowered threshold to $4M and removed prior $0.20 floor. https://www.stocktitan.net/sec-filings/LOOP/8-k.html ; https://www.stocktitan.net/sec-filings/LOOP/8-k-loop-industries-inc-reports-material-event-1740586056ad.html . INV issuer Nov 12 10-Q reports Oct 6 $60M ATM and 17,493,675 shares sold through Nov 9 for $5.4M net: https://innventure.gcs-web.com/static-files/2b8b95a3-593b-4222-bad9-5efaa88cec47#page=36 . Current capacity, original acceptance times, fresh catalysts UNKNOWN. FGL reported share count 75,558 and market value $39,705.73 require independent corporate action verification; not verified float. All speed, acceleration, buyer control, defended support, executable risk, exact ignition, dilution clearance UNKNOWN. NO TRADE APPROVED for all. No continuous tick evidence; no inference from candles.
