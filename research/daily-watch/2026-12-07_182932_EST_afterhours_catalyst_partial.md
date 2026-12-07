@@ -1,0 +1,12 @@
+# December 7 2026 after-hours catalyst research — PARTIAL
+Check 18:29:32 EST. Webull AFTER_MARKET request blocked by interactive authorization. Secondary source https://stockanalysis.com/markets/afterhours/gainers/ dated Dec 7, individual timestamps UNKNOWN. Serious reference-price integrity concern: TWG reference $1.70 matches Friday archive; WFF $0.72 also resembles prior-session reference; cannot verify these are Monday AH trades. Do not treat as fresh ignition or verified current session. Provisional source-reported top five excluding MOD ($10.3B):
+
+|Symbol|Reported price|Reported gain|Reference|Reported cap|
+|---|---:|---:|---:|---:|
+|TWG|3.55|108.75%|1.70|1.76M|
+|DCX|0.25|27.23%|0.20|495.28K|
+|WFF|0.91|26.93%|0.72|13.56M|
+|AURE|0.65|25.00%|0.52|16.94M|
+|NTH|12.80|21.91%|10.50|156.52M|
+
+All volume, bid/ask, spread, quote age, support, speed, buyer control, exact first response, fresh PR/SEC acceptance and dilution clearance UNKNOWN. No verified fresh post-4PM catalyst or news-with-no-move control. Negative controls from https://stockanalysis.com/markets/afterhours/losers/ (same session integrity caveat): GOVX 4.26 -48.70%; RETO 0.24 -41.77%; CVM 0.81 -32.41%; INV 0.09 -31.29%; JDZG 0.09 -15.84%. GOVX historical Dec 4 offering $5.92M at 15:49 ET per prior archive, not fresh. YMAT reported 0.37 -17.34%, conflicts with split-adjusted morning data; exclude from price comparison. Morning record retrieved: 2026-12-07_065724_EST_runner_outcome_partial.md; 06:57 secondary TWG 3.01, WFF 1.09, DCX 0.23. Arithmetic comparisons +17.94%, -16.51%, +8.70% respectively, NOT validated chronological returns due to source reference issue. POAS, SXTC, ZYN absent from visible top 20 gainers, current response UNKNOWN. Momo Meter https://momometer.com/stocks-in-play/2026-12-07 reports 09:29 TWG 2.88, WFF 1.59; no AH confirmation. https://momometer.com/premarket-gappers/2026-12-07 flags historical WFF/JDZG dilution and ZCMD 6-K/424B5; original acceptance UNKNOWN. Fresh SEC/PR search incomplete, no verified FDA/merger/earnings catalyst for primary candidates. All NO TRADE. New file only; original preserved. Do not use provisional observations for model training until timestamps and reference prices validated.
