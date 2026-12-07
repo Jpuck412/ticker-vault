@@ -1,0 +1,10 @@
+# Dec 7 2026 runner outcome — PARTIAL
+Check 06:57:24 EST. Connected Webull ranking and snapshots both rejected: user input required in non-interactive mode. Original GitHub record retrieved: [03:21:23 archive](2026-12-07_032123_EST_overnight_ignition_partial.md), actual baseline 00:08:59 ET. Follow-up same secondary provider https://alphadashpro.com/premarket-gainers/ updated 06:57:03 ET. Individual quote timestamps and bid/ask UNKNOWN.
+|Symbol|OVN price|PRE price|Change|OVN reported volume|PRE reported volume|OVN spread|PRE spread|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|TWG|3.36|3.01|-10.42%|7.8M|4.4M|0.6%|0.3%|
+|WFF|1.22|1.09|-10.66%|6M|8M|2.5%|0.9%|
+|JDZG|0.16|UNKNOWN|UNKNOWN|66.1M|UNKNOWN|4.6%|UNKNOWN|
+|JEM|1.70|1.36|-20.00%|25.7M|3.6M|1.2%|0.7%|
+|DCX|0.26|0.23|-11.54%|9.5M|8M|0.9%|0.0% (unverified)|
+Reported volume arithmetic differences respectively -3.4M,+2M,UNKNOWN,-22.1M,-1.5M; session definitions differ/unverified, not cumulative changes or acceleration. JDZG absent from 06:57 top 20, but StockTitan 05:06 board reports +5%, 38.7M; price UNKNOWN. All four comparable prices deteriorated despite remaining positive vs prior close. No definitive false ignition. New 06:57 leaders POAS $3.32 +127.4% 5.3M spread 0.3%; SXTC $4.63 +32.3% 3.7M spread 0.2%; ZYN $0.32 +30.7% 71.6M spread 0.0% unverified; MOD excluded size. Other earlier leaders ZCMD +244% 70.2M and AZI +53% 24.9M at 05:06 per https://www.stocktitan.net/rankings/stock-movers-today/premarket ; absent from latest AlphaDash top 20, cross-provider coverage differs. StockTitan labels ZCMD older offering pricing (2d), JEM older MOU (4d); original timestamps UNKNOWN, fresh catalysts and dilution clearance UNKNOWN for all. IZM/GOVX not on latest visible board; current response UNKNOWN. GOVX historical offering Dec 4 15:49 ET per baseline. Support, speed, buyer control, executable spread, defined risk, first meaningful response UNKNOWN for all. NO TRADE. Original preserved; new file only. No verified live Webull data. Listing/cap and full cross-file dedup unverified.
