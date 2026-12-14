@@ -1,0 +1,20 @@
+# Overnight ignition — 2026-12-14 03:17:41 EST reference — PARTIAL / QUARANTINED
+Webull PRE_MARKET ranking and overnight-enabled snapshots both rejected: user input required. No direct tape. Premarket begins 04:00 ET; all observations below precede it. Primary secondary source explicitly labels overnight, but venue and individual trade timestamps unverified.
+## Primary cohort — FILTRIX 02:45 ET Dec 14
+Source https://filtrix.net/overnight-movers ; approximate dollar volume, not share volume. Page age ~33 min at reference.
+|Symbol|Price|Change|Approx dollar volume|AlphaDash 02:17 reported shares|AlphaDash spread %|
+|---|---:|---:|---:|---:|---:|
+|YCBD|0.5701|129.51%|3.7M|658K|0.7|
+|YSXT|5.41|82.77%|20.8M|66.4M|1.1|
+|FFAI|0.1606|80.65%|7.9M|UNKNOWN|UNKNOWN|
+|NXL|2.51|59.87%|3M|9.5M|7.7|
+|KAPA|0.4980|55.14%|2.7M|50M|0.4|
+Exceptions same 02:45 source: AKAN 2.10 +44.83% $2.1M; GNLN 1.47 +27.83% $1.9M; YMAT 2.69 +26.89% $2.7M; OLOX .3200 +12.28% $552.9K; ELPW .9893 -4.88% $123.9K negative control. All bid/ask, executable spread, share volume for FILTRIX, individual freshness UNKNOWN. Small-cap/listing eligibility provisional.
+## Earlier observations and conflicts
+https://alphadashpro.com/gap-up-stocks-today/ 01:16:29 ET and https://alphadashpro.com/premarket-gainers 02:17:07 ET: YCBD .76 -> .60 (-21.05%); YSXT 5.35 -> 4.60 (-14.02%); KAPA .52 -> .48 (-7.69%); NXL 2.20 -> 2.13 (-3.18%); YMAT 3.27 -> 3.11; GNLN 1.50 -> 1.40. Identical reported volumes for overlapping symbols, session definition unverified; no acceleration inferred. FILTRIX 02:00 YCBD .5844 -> .5701 at 02:45 (-2.45%), approximate dollar volume $3.1M -> $3.7M. Different providers not a continuous tape. https://www.stocktitan.net/rankings/stock-movers-today/overnight corroborates FFAI +96%, 30.7M shares, NXL +90% 202K, YSXT +78% 3M, KAPA +69% 3.9M, but page clock UNKNOWN; do not use as cutoff-valid observation or combine volume. 
+## Catalysts
+StockTitan board flags FFAI EV manufacturing exit (relative 4h, original clock UNKNOWN), YCBD older name change, NXL older FDA trial protocol, KAPA listing noncompliance, YMAT Nasdaq deficiency; YSXT no verified fresh news. https://septinvesting.com/stocks/sec-filings/bankruptcy reports Dec11 KAPA equity deficiency and 1:10 reverse split effective Dec21; YMAT public-share deficiency, plan due Jan25. AKAN Dec8 $12M convertible preferred offering closed per reproduced 6-K https://www.stocktitan.net/sec-filings/AKAN/6-k-akanda-corp-current-report-foreign-issuer-d279322076f1.html ; prospectus https://www.stocktitan.net/sec-filings/AKAN/424b4-akanda-corp-prospectus-filed-pursuant-to-rule-424-b-4-aaf8e20db244.html reports Nasdaq compliance deadline Dec13, current status UNKNOWN. Original acceptance and PR clocks UNKNOWN for new cohort. All first meaningful response and ignition UNKNOWN; comprehensive dilution clearance UNKNOWN.
+## Archive comparisons
+Retrieved Friday AH https://github.com/Jpuck412/ticker-vault/blob/main/research/daily-watch/2026-12-11_182522_EST_afterhours_catalyst_partial.md : NXL 2.03 -> 2.51 (+23.65%); GNLN 1.31 -> 1.47 (+12.21%); OLOX .33 -> .32 (-3.03%); ELPW 1.16 -> .9893 (-14.72%); GVH absent from sampled top 20, current UNKNOWN. Friday prices provisional, clocks unknown. Prior OLOX financing announcement conflicting 03:00/08:00 ET Dec11; GNLN strategic alternatives 09:00 reported Dec11, original unverified. V2 dated baseline https://github.com/Jpuck412/puck-elite-price-action-v2/blob/main/research/runner-comparisons/2026-10-12_0535_ET_webull_premarket.md : YMAT 3.3797 +161.99%, 5,541,946 shares, bid 3.36 ask 3.37; recurring symbol, not same session. Directory listings show no Dec14 daily-watch file before write and one V2 dated baseline. Within-record dedup by date/symbol/source snapshot; exhaustive cross-file dedup unverified.
+## Verdict
+All speed, volume acceleration, buyers, support, risk, tape and one-candle confirmation UNKNOWN. NO TRADE for all. No verified false ignition or first ignition. Preserve observations for audit, not predictive training.
