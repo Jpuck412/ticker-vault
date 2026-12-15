@@ -1,0 +1,18 @@
+# Overnight ignition vault — 2026-12-15 03:21 EST
+PARTIAL / not eligible for predictive training. Webull ranking and overnight snapshots both attempted, blocked by interactive authorization. Before 04:00 ET, overnight not premarket.
+## Primary cohort
+FILTRIX 01:45 ET (96 minutes old at check), https://filtrix.net/overnight-movers ; price, change vs regular close, approximate dollar volume. StockTitan separate 01:29 ET snapshot (112 minutes old, signed-out delayed), https://www.stocktitan.net/rankings/stock-movers-today/overnight ; reported shares since 21:00 ET and change. AlphaDash separate 01:46:43 ET https://alphadashpro.com/premarket-gainers labels data premarket despite clock; spread only provisional, session volume not comparable.
+|Symbol|01:45 price|gain|dollar volume|01:29 shares|01:29 gain|01:46 reported spread|
+|---|---:|---:|---:|---:|---:|---:|
+|CDT|0.2149|246.61%|12.9M|57.1M|249%|UNKNOWN|
+|DCX|0.3405|100.41%|4.3M|10.6M|144%|0.5%|
+|PTIV|0.4738|100.17%|1.2M|2.4M|79%|1.3%|
+|SPWH|2.67|92.09%|672.1K|248K|92%|0.4%|
+|COOT|0.1800|28.21%|2.5M|13.1M|14%|UNKNOWN|
+Exceptions same sources/times: HUBC .195 +21.88% $3.6M, 18.6M shares +24%; BZAI .0984 +18.70% $1.1M, 11M shares +52%; FUSE .1898 +27.04% $297K, 819K shares +33%, older AI showcase flag original time UNKNOWN. OLB negative control 01:29 -14%, 15.2M shares, price UNKNOWN. FFAI flat 01:29 13.3M shares, price UNKNOWN. No verified false ignition. All individual quote freshness, actual bid/ask, speed, acceleration, buyer control, support, risk, exact first ignition, comprehensive dilution clearance UNKNOWN; NO TRADE for all. Capitalization and exchange eligibility not independently checked except SPWH Nasdaq. No inferred candle ignition. No comparable volume deltas.
+## SPWH verified catalyst correction to prior record
+Issuer PR Dec 14 16:50 ET: proposed $3.05 cash acquisition, conditional closing expected early 2027. https://www.globenewswire.com/news-release/2026/12/14/3421209/30783/en/sportsman-s-warehouse-to-unite-with-great-american-outdoors-group-to-better-serve-sportsmen-and-women.html
+SEC accepted Dec 14 17:30:12 ET https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm
+Fetched prior vault 2026-12-14_183203_EST_afterhours_catalyst_partial.md: SPWH 17:01 $2.82 (11 min after PR), 17:20 $2.77, 17:53 $2.70. First meaningful response UNKNOWN, earliest archived elevated observation 17:01. Yahoo Blue Ocean ATS 01:40:59 $2.65 +90.65% https://finance.yahoo.com/quote/SPWH/sec-filing/ ; 01:45 $2.67 is -5.32% vs 17:01 and -1.11% vs 17:53. Merger repricing, not confirmed fresh overnight ignition. Other primary catalysts UNKNOWN; StockTitan no fresh news flags for CDT/DCX/PTIV/COOT, not proof of absence. Financing checks incomplete.
+## Historical comparison
+Prior AH archive fetched; YTRA XPON YSXT current comparable quotes UNKNOWN. MSAI AlphaDash 01:46 $3.62 vs prior 17:20 $4.23 (-14.42%), session/reference unverified. GNLN AlphaDash $1.78 +54.8% session unverified. ESYN AlphaDash +204.3% absent from overnight-specific top list; not accepted as new ignition. V2 fetched research/runner-comparisons/2026-10-12_0535_ET_webull_premarket.md: no symbol overlap with primary five, methodology requires bid/ask and follow-up. Deduplicated within record by date/symbol/source snapshot time; exhaustive cross-file dedup UNKNOWN. Prior files untouched. No approved trades.
