@@ -1,0 +1,18 @@
+# Overnight ignition — 2026-12-16 03:21:45 EST
+PARTIAL; research only, quarantine from predictive training. Webull PRE_MARKET ranking and overnight snapshots attempted; both require interactive user input. No verified live tape. Overnight 21:00–04:00 ET, not premarket.
+## Primary five
+FILTRIX https://filtrix.net/overnight-movers 01:45 ET (97 minutes old at cutoff); StockTitan https://www.stocktitan.net/rankings/stock-movers-today/overnight 00:29 ET (173 minutes old). Separate observations, not synchronized. StockTitan cumulative shares since 21:00; FILTRIX approximate dollar volume.
+|Symbol|01:45 price|%|Dollar volume|00:29 %|00:29 shares|
+|---|---:|---:|---:|---:|---:|
+|NXL|2.19|39.17|1.3M|38|459K|
+|CWD|0.3201|38.63|1.2M|23|2.6M|
+|AMOD|0.0551|21.37|4.7M|24|80M|
+|EVRL|0.3660|15.97|2.3M|23|5.9M|
+|BZAI|0.2389|12.58|1.1M|12|4.2M|
+## Exceptions
+PMAX 01:45 $0.3396 +8.29% $1.6M dollar volume; 00:29 +30%, 2.6M shares, consolidation flag. CDT 00:29 +8% 30.5M shares; DCX -23% 266K; ANNX -36% 52K. PPCB AlphaDash 02:31 $3.18 +70.1%, 78M shares, 4.1% spread; session and reference close suspect, not verified overnight. AlphaDash https://alphadashpro.com/premarket-gainers also NXL $2.16 +50%, 12.6M, 0.5% spread; https://alphadashpro.com/gap-up-stocks-today/ uses NXL prior close $1.44 inconsistent with FILTRIX implied ~$1.57. AlphaDash BZAI not captured. Do not merge incompatible feeds or subtract volumes. Individual quote timestamps, bid/ask, executable spreads UNKNOWN for all.
+## Catalysts
+StockTitan 00:29 flags NXL clinical results ~16h earlier, CWD land sale ~17h, BZAI marketplace approval ~16h, PMAX consolidation ~14h; original clocks UNKNOWN, no verified fresh overnight PR. AMOD/EVRL/CDT no verified news. NXL older Dec10 09:35:15 ET SEC acceptance https://www.sec.gov/Archives/edgar/data/1527352/000182912626013313/0001829126-26-013313-index.htm separate FDA-informed protocol event, not today's catalyst. NXL S-1 https://www.sec.gov/Archives/edgar/data/1527352/000182912626013243/nexalintech_s1.htm discounted share purchase agreement, additional 49,018 shares permitted before shareholder approval, Dec18 vote and Jan4 listing equity deadline; actual issuance UNKNOWN. Dec4 16:05 issuer meeting adjournment https://nexalin.com/nexalin-technology-adjourns-special-meeting-of-stockholders-to-december-18-2026/ . DCX prior 6-K https://www.sec.gov/Archives/edgar/data/1957413/000149315226056848/form6-k.htm reverse split and warrant risk; ANNX prior 8-K https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm masked trial continuation. Original new PR/SEC clocks and dilution clearance for remaining names UNKNOWN.
+## Archive comparison
+Retrieved Dec15 AH record ./2026-12-15_183200_EST_afterhours_catalyst_partial.md: NXL $2.43 17:15 -> $2.19 01:45 (-9.88%); PPCB $3.97 17:15 -> $3.18 02:31 (-19.90%, session unverified). BZAI yesterday 1.02B cumulative at 17:24 vs new trading day 4.2M at 00:29, not comparable increments. DCX and ANNX remain negative controls, not confirmed false ignition. Retrieved V2 October12 baseline https://github.com/Jpuck412/puck-elite-price-action-v2/blob/main/research/runner-comparisons/2026-10-12_0535_ET_webull_premarket.md no overlap with today's ten. Directory listings checked; within-record date/symbol/snapshot deduplication, exhaustive cross-file dedup unverified. New file only.
+All candidates NO TRADE: speed, volume acceleration, buyer control, support, risk, confirmation, exact first ignition, first meaningful response, individual quote freshness UNKNOWN. Current capitalization/listing eligibility not fully verified. No candles used to infer ignition.
