@@ -1,0 +1,16 @@
+# Runner outcome — 2026-12-16 07:00:51 EST
+PARTIAL; research only; quarantine from predictive training. Original retrieved: ./2026-12-16_032145_EST_overnight_ignition_partial.md (blob 32d49f2aefb90e0b9447391cf4c1c1668f60294a). Webull snapshot and PRE_MARKET ranking both blocked by interactive authorization. No live quotes.
+## Price comparison
+Original FILTRIX 01:45 ET; follow-up AlphaDash 05:59:59 ET https://alphadashpro.com/premarket-gainers/ or MarketChameleon 05:28 ET https://marketchameleon.com/Reports/PremarketTrading/ (rounded prices).
+NXL 2.19 -> 2.34 +6.85%, +49% headline, spread 0.4%, reported 4M shares.
+CWD .3201 -> .27 -15.65%, +17.6% headline, spread .7%, reported 5.2M.
+AMOD .0551 -> approx .04 (~-27.4%), -6.9% headline, 52.1M premarket shares.
+BZAI .2389 -> approx .22 (~-7.9%), +1.9% headline, 6.9M premarket shares.
+EVRL .366 -> UNKNOWN; PMAX .3396 -> UNKNOWN; CDT original price UNKNOWN -> approx .03; PPCB 3.18 at 02:31 (session unverified) -> UNKNOWN; DCX and ANNX original and follow-up prices UNKNOWN. All other spreads UNKNOWN. Actual bid/ask, support, individual quote freshness UNKNOWN.
+## Same-provider cumulative shares and headline change
+StockTitan 00:29 overnight -> 05:03 premarket, cumulative since 21:00, https://www.stocktitan.net/rankings/stock-movers-today/premarket
+NXL .459M -> 4.3M (+3.841M), +38% -> +57%; CWD 2.6M -> 8.1M (+5.5M), +23% -> +23%; AMOD 80M ->154.3M (+74.3M), +24% -> +7%; EVRL 5.9M ->7.3M (+1.4M), +23% -> +4%; BZAI 4.2M ->15.4M (+11.2M), +12% -> +6%; PMAX 2.6M ->5.2M (+2.6M), +30% -> -7%; CDT 30.5M ->41.4M (+10.9M), +8% -> -14%. Other volume deltas UNKNOWN. Do not subtract different provider/session volumes.
+## New leaders
+AlphaDash 05:59:59 HCAI 3.83 +55.1% 3.5M .3% spread; GDHG 1.58 +32.8% 6.5M .6%; GYRE 5.43 +20.9% 188K .2%. YMAT 05:47:16 2.07 +13.7% 2.5M 1% spread https://alphadashpro.com/premarket-gainers . GDHG was already in prior evening archive, not new across all sessions. HCAI and GDHG absent from original overnight cohort. HCAI supply agreement flagged 19m before StockTitan 05:03 board (approx 04:44, not original verified clock); TGEN strategic partnership flagged 10h earlier. NXL clinical, CWD land sale, BZAI marketplace, PMAX consolidation flags already observed at 00:29; original publication times UNKNOWN. No fresh original PR/SEC timestamp independently verified. Prior NXL S-1 financing risk, DCX reverse split/warrants and ANNX clinical controls preserved by reference to original. Comprehensive dilution clearance UNKNOWN.
+## Outcome
+NXL continuation relative to overnight price; CWD, AMOD, BZAI deterioration; EVRL headline deterioration; PMAX and CDT headline reversal; PPCB/DCX/ANNX unresolved absence from sampled boards, not confirmed disappearance. No verified false ignition. Latest timestamped source 61 minutes old at cutoff. Cross-provider prices indicative; rounded sub-dollar prices unsuitable for precise returns. All NO TRADE: speed, volume acceleration, buyer control, defended support, executable risk and exact ignition UNKNOWN. No candles used. Original unchanged; new file only.
