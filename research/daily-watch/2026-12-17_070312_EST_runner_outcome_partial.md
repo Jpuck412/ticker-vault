@@ -1,0 +1,16 @@
+# Runner outcome comparison — 2026-12-17 07:03:12 EST
+PARTIAL; quarantine from predictive training. Original retrieved and preserved: [03:16 archive](./2026-12-17_031612_EST_overnight_ignition_partial.md), blob 70bb014e2d877519f3c26a087ee704b5bc2d8dde. Webull PRE_MARKET ranking and seven-symbol snapshot both attempted; interactive authorization required.
+Baseline FILTRIX https://filtrix.net/overnight-movers 21:45 ET interpreted Dec16, rollover unconfirmed. Follow-up AlphaDash https://alphadashpro.com/premarket-gainers/ Dec17 03:00:01 ET (overnight by clock, provider calls premarket; session attribution unverified; 4h03m stale). No verified post-04:00 snapshot.
+|Symbol|Baseline price|03:00 reported price|Conditional price change|Reported shares|Reported spread|
+|---|---:|---:|---:|---:|---:|
+|LVWR|0.4000|0.78|+95%|19.3M|0.1%|
+|AMIX|1.88|1.82|-3.19%|6.1M|0.5%|
+|CSTE|0.2946|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|
+|NUR|0.2388|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|
+|MIRA|0.1208|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|
+|ZNB|0.1506|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|
+|AMOD|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|
+Baseline share volumes UNKNOWN; dollar volumes cannot be subtracted from share volumes. All volume changes since baseline UNKNOWN. AlphaDash 01:46:58 https://alphadashpro.com/premarket-gainers LVWR 0.79 +311.4% 19.3M spread 0.5%; AMIX 1.83 +60.5% 6.1M spread 1.7%. At 03:00 LVWR +305.2%, AMIX +59.6%; unchanged rounded volume, narrower reported spreads, not executable quotes. Cross-provider price changes conditional on timestamps and adjustments.
+Additional 03:00 candidates: CSAI $0.74 +93.5% 132M spread 1.9%; SKIL $3.34 +87.6% 39.3M 4.7%; LIDR $1.07 +82.6% 200M 0.9%; OLB $0.21 +66.7% 474M 0.4%; RZAI $1.40 +62.2% 1.4M 1.4%. All newly observed relative to primary cohort, not verified fresh ignition. Capitalization and volume session unknown.
+Tapeboard https://tapeboard.com/movers/premarket reports SKIL $3.65 +105.1%, LIDR $1.12 +91.1%, MB $5.19 +53.1%, HCAI $3.40 +37.6%, CANG $1.44 +37.1%, but no reliable current ET timestamp; related https://tapeboard.com/scanner/premarket-movers-scanner explicitly 00:55 UTC Dec17 = 19:55 ET Dec16. Excluded from chronological comparison. MarketChameleon https://marketchameleon.com/Reports/PremarketTrading/ dated Dec16, excluded.
+Catalysts carried from original: AMIX issuer PR Dec16 19:00 ET https://www.globenewswire.com/news-release/2026/12/17/3423207/0/en/autonomix-medical-strengthens-u-s-intellectual-property-portfolio-with-new-neural-sensing-and-feedback-guided-denervation-patent.html; first captured elevated reading 19:49, not first ignition. MIRA ATM https://www.sec.gov/Archives/edgar/data/1904286/000149315226056842/form8-k.htm and lab results https://www.sec.gov/Archives/edgar/data/1904286/000149315226057027/form8-k.htm acceptance times unknown. CSTE bankruptcy flag and ZNB split flag unverified. Other fresh catalyst times UNKNOWN. No verified false ignition; five unresolved follow-ups, not proven disappearances. No verified post-4 continuation. All speed, volume acceleration, buyer control, support, bid/ask, quote freshness, defined risk UNKNOWN. NO TRADE for all. No overwrite.
