@@ -1,0 +1,13 @@
+# Overnight ignition — 2026-12-18 03:23:42 EST
+PARTIAL; quarantine from predictive training. Webull PRE_MARKET ranking and overnight snapshots attempted; interactive authorization required. Public fallback FILTRIX https://filtrix.net/overnight-movers dated Dec18 03:00 ET, 24 minutes old at capture; overnight 21:00–04:00, not premarket. Individual quote timestamps UNKNOWN.
+|Symbol|Price|Gain vs regular close|Approx overnight dollar volume|
+|---|---:|---:|---:|
+|BDRX|2.63|167.90%|6.8M|
+|SRTM|0.1610|106.15%|9.1M|
+|CNEY|4.32|55.40%|1.5M|
+|CDT|0.0295|39.81%|3.2M|
+|SER|2.06|31.21%|4M|
+Exceptions same timestamp: LOOP 0.1495 +12.07% $1.7M; LVWR 0.2104 -22.07% $295.2K; AMIX 0.8822 -12.65% $190.3K. Listing/market cap eligibility provisional. Share volume, bid, ask, spread, quote freshness, speed, acceleration, buyers, support, defined risk and actual first ignition UNKNOWN for all. NO TRADE all.
+Earlier FILTRIX 01:15 ET BDRX 2.58 +163.14% $5.9M; to 03:00 +1.94% price and +$0.9M approximate dollar turnover, not share acceleration. MarketChameleon Dec17 20:00 ET https://marketchameleon.com/reports/afterhourstrading BDRX 2.45 +149.6%, CNEY 4.96 +78.6%; conditional overnight changes +7.35% and -12.90%. https://marketchameleon.com/ reports AH shares BDRX 8.50M CNEY 22.10M LOOP 35.75M CDT 28.57M; not overnight shares. https://stocksetups.com/movers/after-hours Dec17 20:00 SER 2.00 +27.39% 84.33K shares; conditional overnight +3%. Conflicting CNEY $8 observation from https://stockanalysis.com/markets/afterhours/gainers/ lacks precise clock; excluded. AlphaDash https://alphadashpro.com/premarket-gainers 00:32 labeled premarket, volume window unverified; excluded.
+Catalysts: secondary https://stocksetups.com/articles/after-hours-stock-movers-2026-12-17 reports BDRX ADR ratio change 1:400 to 1:16000 around Jan6 2027, CNEY ~$2.2M registered direct financing Dec16–17; original SEC acceptance and PR timestamps UNKNOWN; causal link UNKNOWN. BDRX filing flag https://www.quantisnow.com/insight/sec-form-6-k-filed-by-biodexa-pharmaceuticals-plc-american-depositary-6834125. Other fresh catalysts and dilution clearance UNKNOWN.
+Historical reads successful: ticker-vault research/daily-watch/2026-12-17_070312_EST_runner_outcome_partial.md (LVWR 0.78 AMIX 1.82 provisional 03:00 Dec17; now negative headline controls; no corporate action clearance); puck-elite-price-action-v2 research/runner-comparisons/2026-10-12_0535_ET_webull_premarket.md (no primary ticker overlap; baseline had actual bid/ask unlike today). CNEY and CDT recurring from prior evening conversation, unsaved evening record not assumed present. Unique date/symbol/snapshot keys within record; exhaustive historical dedup not verified. No overwrite.
