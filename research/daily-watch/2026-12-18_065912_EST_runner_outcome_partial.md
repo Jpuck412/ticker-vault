@@ -1,0 +1,16 @@
+# Runner outcome comparison — 2026-12-18 06:59 ET
+PARTIAL; research quarantine, NO TRADE all. Original retrieved: https://github.com/Jpuck412/ticker-vault/blob/main/research/daily-watch/2026-12-18_032342_EST_overnight_ignition_partial.md (03:23 capture, 03:00 overnight observations). Webull PRE_MARKET ranking and eight-symbol extended snapshots both failed: interactive user input required.
+Follow-up source https://filtrix.net/premarket-movers Dec18 06:58 ET; individual quote freshness UNKNOWN. Earlier follow-up https://momometer.com/premarket-gappers/2026-12-18 04:25 ET displayed, bars delayed at least 15 min. https://alphadashpro.com/premarket-gainers/ 05:19:51 ET.
+|Symbol|03:00 price|overnight gain|overnight dollar volume|follow-up ET|price|gap|reported shares|return vs 03:00|
+|---|---:|---:|---:|---|---:|---:|---:|---:|
+|BDRX|2.63|167.90%|6.8M|06:58|2.09|112.90%|3929838|-20.53%|
+|SRTM|0.1610|106.15%|9.1M|04:25|0.1088|39.3%|15M|-32.42%|
+|CNEY|4.32|55.40%|1.5M|06:58|4.02|44.60%|2263125|-6.94%|
+|CDT|0.0295|39.81%|3.2M|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|
+|SER|2.06|31.21%|4M|06:58|1.94|23.57%|2327076|-5.83%|
+|LOOP|0.1495|12.07%|1.7M|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|
+|LVWR|0.2104|-22.07%|295.2K|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|UNKNOWN|
+|AMIX|0.8822|-12.65%|190.3K|06:58|0.89|-12.38%|203793|+0.88%|
+Returns conditional on comparable unadjusted prices. Overnight dollar volume not comparable with premarket shares; change UNKNOWN for all. SRTM absent from 06:58 board, not proof of disappearance. CDT, LOOP, LVWR unresolved. Earlier BDRX 01:15 $2.58 -> 2.09 -18.99%; Dec17 20:00 $2.45 -> -14.69%; CNEY Dec17 20:00 $4.96 -> -18.95%; SER Dec17 20:00 $2 -> -3%.
+New leaders at 06:58 TKLF $2.35 +62.07% 9510282 shares; CGTL $1.98 +35.68% 6498758 shares; listing/cap verification incomplete. CGTL 04:25 $2.51 +72.2% 1.8M shares (MomoMeter), 05:13:34 $2.15 5.3M shares 0.5% spread, 05:19:51 $1.98 5.5M 0.5% spread (AlphaDash); -21.12% vs 04:25, +200K rounded reported shares over 6m17s within AlphaDash, not acceleration. CNEY AlphaDash 05:13:34 $3.70 976K -> 05:19:51 $3.78 994K (+18K rounded), spread 0.5% both. SER $1.91 1.3M at both times, 0.5% both. Other spreads UNKNOWN. No executable bid/ask, support, tick speed, buyer control or defined risk verified. No verified false ignition. RDHL additional untimed StockAnalysis board $0.46 +22.48% 9.79M shares, excluded from timed comparison https://stockanalysis.com/markets/premarket/gainers/.
+BDRX original issuer PR verified Dec17 16:48 ET https://rss.globenewswire.com/news-release/2026/12/17/3424091/0/en/adr-ratio-change.html; 40:1 ADR consolidation expected Jan6 2027, not effective today per release. Secondary SEC acceptance report 17:05 ET https://www.stocktitan.net/sec-filings/BDRX/6-k-biodexa-pharmaceuticals-plc-current-report-foreign-issuer-30c54a4b9266.html; original EDGAR acceptance unverified. Earliest archived elevated observation 20:00 $2.45 +149.6%, 192 min after PR; first ignition UNKNOWN. CNEY prior financing flag ~$2.2M, original timing unknown. AMIX prior patent Dec16 19:00 from baseline. Other fresh catalysts and dilution clearance UNKNOWN. No original records overwritten. All observations provisional; no training eligibility until validated.
