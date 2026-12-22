@@ -1,0 +1,13 @@
+# Overnight ignition — 2026-12-22 03:15:35 EST
+PARTIAL / QUARANTINE / NO TRADE. Webull PRE_MARKET ranking attempted; interactive authorization required. Public fallback https://filtrix.net/overnight-movers snapshot 02:45 ET Dec 22 (30 min stale), overnight not premarket. Individual quote times UNKNOWN. Dollar volume approximate, share volume UNKNOWN. 
+|Symbol|Price|Gain|Dollar volume|
+|---|---:|---:|---:|
+|HUBC|0.2012|84.59%|6.7M|
+|AIMD|0.7556|28.92%|3.3M|
+|CGEM|10.57|19.30%|412.8K|
+|CPHI|0.5343|19.21%|3.8M|
+|PEPG|4.87|11.19%|194.7K|
+AXTQ +15.07% $23.90 excluded from primary selection because instrument/size eligibility not verified; all selected listing/size eligibility provisional. PEPG retained for historical comparison. Controls OMSW .1152 -47.66% $1.4M; ENSC .3001 -14.50% $218.8K; FLD .1539 -11.19% $455.3K; AMOD .0764 -15.02% $1M; RZAI .6201 +10.55% $148.8K. 
+Earlier same feed search snippet 21:15 ET (assumed Dec21 rollover) HUBC .2483 +127.80% $1.4M; conditional price change -18.97%, dollar volume +5.3M, not acceleration. 
+Historical comparison retrieved Dec21 AH archive blob 58b92b81b81dba815146407e91ce7091b40523e1: PEPG 16:19 $5.08 now -4.13%; ENSC .4766 now -37.03%. Market Chameleon Dec21 20:00 https://marketchameleon.com/Reports/AfterHoursTrading/?pap_aid=mapsyntax. PEPG $5.40, CGEM $10.20, FLD $.24, ENSC $.35, OMSW $.12 (rounded). OMSW previous $8M offering at $.50 reported Dec21 08:15, see prior archive; no causal inference. HUBC older nonbinding merger with new equity, existing holders ~5% before PIPE, reverse split authorization risk: https://www.stocktitan.net/sec-filings/HUBC/6-k-hub-cyber-security-ltd-current-report-foreign-issuer-16a60b14c998.html secondary acceptance Dec9 16:01, issuer filing https://investors.hubsecurity.com/static-files/3305dbd9-a233-41b7-a23e-ca6108887308 ; not verified fresh catalyst. Fresh original PR/SEC acceptance and dilution clearance UNKNOWN all five. 
+V2 baseline retrieved research/runner-comparisons/2026-10-12_0535_ET_webull_premarket.md blob 6e1af93b0f14777900c3072d815c2df423bb341b; no primary overlap; baseline had bid/ask, current does not. Within record unique date/symbol/snapshot; exhaustive historical dedup UNKNOWN. Future-dated AlphaDash Dec22 evening readings excluded. All executable spreads, quote freshness, speed, volume acceleration, buyer control, support, risk and actual first ignition UNKNOWN. No candle inference. No entry approved. Original records preserved.
