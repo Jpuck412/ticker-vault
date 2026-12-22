@@ -1,0 +1,14 @@
+# 2026-12-22 18:26:32 EST — after-hours catalyst vault
+PARTIAL / QUARANTINE / NO TRADE. Webull AFTER_MARKET authorization requires interactive input. Public fallback https://www.stocktitan.net/rankings/stock-movers-today/after-hours snapshot 17:46 ET, delayed 15 min, rounded gains vs 16:00 close. Prices withheld, volume accumulation scope unknown, individual quote timestamps unknown, capitalization eligibility provisional.
+
+|Symbol|AH gain|Reported volume|RVOL|Catalyst|
+|---|---:|---:|---:|---|
+|HTCR|62%|11.1M|883x|16:05 issuer distribution agreement|
+|ABTS|39%|710K|5.5x|UNKNOWN|
+|BTCT|19%|7.3M|48x|UNKNOWN|
+|JDZG|18%|16.1M|69x|UNKNOWN|
+|VRAX|16%|3.4M|33x|UNKNOWN|
+
+HTCR original issuer PR 16:05 ET https://www.globenewswire.com/news-release/2026/12/22/3426442/0/en/heartcore-enters-into-a-distribution-agreement-with-cipher-core-to-bring-complete-cipher-encryption-technology-to-the-u-s-market.html ; original 8-K https://www.sec.gov/Archives/edgar/data/1892322/000149315226057881/form8-k.htm ; secondary filing time 16:05 https://shamrockwire.com/summary/6491 (original acceptance UNKNOWN). Nonexclusive distribution, no guaranteed sales, technology not independently verified by issuer. Separate delayed untimed reading $1.91 +73.35%, cap $2.97M https://www.stocktitan.net/news/HTCR/heart-core-enters-into-a-distribution-agreement-with-cipher-core-to-1uvx18jextn1.html ; not chronological. First timestamped elevated board 17:46, 101 min after PR, not actual ignition. 
+Controls: CSTE -56% at 17:46; options delisting alert 15:13 https://www.miaxglobal.com/alert/2026/12/22/miax-exchange-group-options-markets-delisting-caesarstone-ltd-cste-2 ; bankruptcy/delisting historical. DCOY +12% 33.7M 610x earlier antiviral news; FLD +12% 97M 456x older reverse split; CPHI 2418x reported RVOL, price/change unknown. SRXH original earnings 16:05 https://www.globenewswire.com/news-release/2026/12/22/3426448/0/en/srx-global-reports-fiscal-2026-financial-results.html ; net loss $21.7M, common attributable loss $37.5M, response UNKNOWN, not zero. SEC index https://www.stocktitan.net/sec-filings/2026-12-22/ reviewed; original acceptance and comprehensive 424B/S-3/ATM/equity line checks incomplete. 
+Historical comparison: retrieved research/daily-watch/2026-12-22_070017_EST_runner_outcome_partial.md blob 49581c46d0741ad17054cc86860e8a9070a9d222. Morning primary HUBC AIMD CGEM CPHI PEPG; no top-five overlap. CPHI and FLD recurring controls. CGEM earlier-session clinical reversal: +16.95% 06:40, preliminary results 07:00, below prior close 07:17, -12.53% 08:01, -18.51% 13:01 https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026 ; not tonight's AH return. Morning cohort current AH prices UNKNOWN. Prior-day public boards excluded. All executable spreads, support, buyer control, tick speed, acceleration, exact ignition, dilution clearance UNKNOWN. No verified zero-move news case. No earlier records overwritten. No trade approved.
